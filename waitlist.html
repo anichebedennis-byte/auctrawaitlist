@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auctra Waitlist</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="waitlist-container">
+
+    <img src="Auctra.png" class="hero-logo">
+
+    <h1>Join the Auctra Waitlist</h1>
+
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <div class="step active" id="step1">
+        <h2>What best describes you?</h2>
+
+        <button class="option" data-value="Founder">Founder</button>
+        <button class="option" data-value="Freelancer">Freelancer</button>
+        <button class="option" data-value="Agency">Agency</button>
+        <button class="option" data-value="Startup Team">Startup Team</button>
+        <button class="option" data-value="Student Builder">Student Builder</button>
+    </div>
+
+    <div class="step" id="step2">
+        <h2>What are you building?</h2>
+
+        <button class="option" data-value="SaaS">SaaS</button>
+        <button class="option" data-value="AI Product">AI Product</button>
+        <button class="option" data-value="Marketplace">Marketplace</button>
+        <button class="option" data-value="E-commerce">E-commerce</button>
+        <button class="option" data-value="Mobile App">Mobile App</button>
+    </div>
+
+    <div class="step" id="step3">
+        <h2>What's your biggest challenge?</h2>
+
+        <button class="option" data-value="Building">Building</button>
+        <button class="option" data-value="Marketing">Marketing</button>
+        <button class="option" data-value="Customers">Customers</button>
+        <button class="option" data-value="Analytics">Analytics</button>
+        <button class="option" data-value="Operations">Operations</button>
+    </div>
+
+    <div class="step" id="step4">
+
+        <h2>Your Email Love</h2>
+
+        <input
+          type="email"
+          id="email"
+          placeholder="name@auctra.com"
+        >
+
+        <button class="primary-btn" id="submitBtn">
+            Book My Spot
+        </button>
+
+        <div class="loading" id="loading">
+            <div class="loader"></div>
+            <p>Booking,wait.. i have a suprise have a suprise love ...</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
